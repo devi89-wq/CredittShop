@@ -1,0 +1,20 @@
+{
+  "overview": "CreditShop is a full-stack credit profile ecommerce platform where users can browse and purchase products, manage their shopping cart, track orders, and view their credit profile with a personalized credit score and available credit limit.",
+  "features": [
+    "Product catalog with search and category filters",
+    "Shopping cart with quantity management",
+    "Checkout and order management",
+    "User profiles with credit score and tier visualization",
+    "Admin dashboard for product and order management",
+    "Internet Identity authentication"
+  ],
+  "category": "ecommerce",
+  "tags": [
+    "ecommerce",
+    "credit",
+    "fintech",
+    "shopping",
+    "orders"
+  ],
+  "last_updated": "2026-05-12T16:08:09.994Z"
+}

@@ -1,0 +1,6 @@
+/vendor
+/.env
+/database/database.sqlite
+/storage/*.key
+/storage/logs/*.log
+/bootstrap/cache/*.php

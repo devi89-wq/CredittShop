@@ -1,0 +1,35 @@
+{
+  "name": "@caffeine/template-app",
+  "type": "module",
+  "engines": {
+    "node": ">=16.0.0",
+    "pnpm": ">=7.0.0",
+    "npm": "please use pnpm"
+  },
+  "scripts": {
+    "build": "pnpm -r --if-present run build",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "check": "pnpm -r --if-present run check",
+    "fix": "pnpm -r --if-present run fix",
+    "backend:install": "cd src/laravel-backend && composer install",
+    "backend:migrate": "cd src/laravel-backend && php artisan migrate --seed",
+    "backend:serve": "cd src/laravel-backend && php artisan serve --host=127.0.0.1 --port=8002",
+    "dev:laravel": "cd src/laravel-backend && php artisan serve --host=127.0.0.1 --port=8002",
+    "dev:frontend": "cd src/frontend && npm run dev",
+    "dev": "npx --yes concurrently -k \"npm run dev:laravel\" \"npm run dev:frontend\"",
+    "bindgen": "caffeine-bindgen --did-file ./src/backend/dist/backend.did --out-dir ./src/frontend/src --actor-interface-file --force"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.4"
+  },
+  "dependencies": {
+    "@caffeineai/core-infrastructure": "^0.3.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@biomejs/biome",
+      "esbuild",
+      "sharp"
+    ]
+  }
+}
